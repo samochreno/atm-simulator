@@ -1,0 +1,12 @@
+.vs/
+*.vcxproj.user
+ipch/
+/x64/
+/Debug/
+/Release/
+/*/x64/
+/*/Debug/
+/*/Release/
+
+# Written by the program: names, emails and plain-text passwords
+Accounts.txt
